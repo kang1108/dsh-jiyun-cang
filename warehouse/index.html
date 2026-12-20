@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#122136">
+  <meta name="description" content="机电云仓：面向机电施工单位的仓库材料领用、审批、发料与库存台账离线应用。">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="机电云仓">
+  <meta name="robots" content="noindex,nofollow">
+  <title>机电云仓 · 仓库材料领用</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <link rel="stylesheet" href="./assets/license.css">
+</head>
+<body>
+  <div id="app">
+    <div role="status" aria-live="polite" style="min-height:100vh;display:grid;place-items:center;color:#7a8496;font-family:'Microsoft YaHei',sans-serif;font-size:14px">正在载入机电云仓…</div>
+  </div>
+  <div id="modalRoot"></div>
+  <div id="confirmRoot"></div>
+  <div id="toastRoot" class="toast-root" role="status" aria-live="polite"></div>
+  <div id="printArea" class="print-area" aria-hidden="true"></div>
+  <noscript>
+    <div style="padding:24px;font-family:'Microsoft YaHei',sans-serif;color:#152033">本应用需要启用 JavaScript 才能运行。请在浏览器设置中允许 JavaScript 后重新打开。</div>
+  </noscript>
+  <script src="./assets/license.js" defer></script>
+  <script src="./assets/icons.js" defer></script>
+  <script src="./assets/seed.js" defer></script>
+  <script src="./assets/doc-parser.js" defer></script>
+  <script src="./assets/vendor/xlsx/xlsx.full.min.js" defer></script>
+  <script src="./assets/vendor/mammoth/mammoth.browser.min.js" defer></script>
+  <script src="./assets/vendor/docx/pizzip.min.js" defer></script>
+  <script src="./assets/vendor/docx/docxtemplater.min.js" defer></script>
+  <script src="./assets/vendor/docx/imagemodule.js" defer></script>
+  <script src="./assets/vendor/pdf/pdf.min.js" defer></script>
+  <script src="./assets/vendor/tesseract/tesseract.min.js" defer></script>
+  <script src="./assets/app.js" defer></script>
+</body>
+</html>

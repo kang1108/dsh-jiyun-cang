@@ -1,0 +1,44 @@
+{
+  "name": "dsh-jiyun-cang",
+  "version": "1.0.7",
+  "description": "Bundles the local-first 机电云仓 warehouse app as a DeepSeek Harness skill for material requests, approvals, issuing, receiving, stock checks, and backup summaries.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "dsh-skill",
+    "warehouse",
+    "inventory",
+    "机电云仓"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "skills",
+    "warehouse",
+    "icon.png",
+    "screenshots.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kang1108/dsh-jiyun-cang.git"
+  },
+  "homepage": "https://github.com/kang1108/dsh-jiyun-cang#readme",
+  "bugs": {
+    "url": "https://github.com/kang1108/dsh-jiyun-cang/issues"
+  }
+}

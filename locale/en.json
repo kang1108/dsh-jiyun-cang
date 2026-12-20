@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Jidian warehouse",
+    "description": "Packages the local-first Jidian warehouse app as a skill for launching it, guiding material requests, approvals, issuing, receiving, and stock checks, and summarizing exported backups.",
+    "detail": "docs/DETAIL.md"
+  }
+}

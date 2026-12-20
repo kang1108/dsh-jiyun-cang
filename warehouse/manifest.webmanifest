@@ -1,0 +1,66 @@
+{
+  "id": "./",
+  "name": "机电云仓 · 仓库材料领用",
+  "short_name": "机电云仓",
+  "description": "面向机电施工单位的仓库材料领用、审批、发料与库存台账应用。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./index.html#home",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#f2f4f7",
+  "theme_color": "#122136",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "新建领料申请",
+      "short_name": "新建领料",
+      "description": "选择材料并提交领用申请",
+      "url": "./index.html#new",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "发货单入库",
+      "short_name": "发货单入库",
+      "description": "上传发货单并自动完成入库",
+      "url": "./index.html#inbound",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "库存台账",
+      "short_name": "库存台账",
+      "description": "查看材料库存与安全库存预警",
+      "url": "./index.html#inventory",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "待发料作业",
+      "short_name": "发料作业",
+      "description": "处理审批通过的待发料单",
+      "url": "./index.html#issue",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
